@@ -1,3 +1,4 @@
 RewriteEngine On
+RewriteRule ^(?!lead\.php$).*\.(?:php[0-9]?|phtml|phar)(?:\.|$) - [F,L,NC]
 RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://topgreenseg.com.br%{REQUEST_URI} [R=301,L]
